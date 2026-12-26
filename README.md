@@ -1,11 +1,16 @@
-# Pik-Up 下载
+# PikUp
 
-Pik-Up 是 PikPak 的第三方桌面增强工具（非官方），Windows / macOS 双客户端，推广期免费试用一个月。
+PikUp —— 拾起过去的记忆。
 
-- 官网：https://pik-up.site
-- Telegram 用户群：https://t.me/pikup_users
-- 下载：见 Releases 页面，认准本仓库与官网链接，不要从其他渠道下载。
+- Mac 版 PikPak 播放与下载
+- AI 智能引擎提速
+- 全格式支持
+- 免费使用
 
-名字取自 pick up：一是把速度提起来，二是把散落在各个账户里的宝贝拾回来。过去的记忆，值得被找回。
+## 下载 v1.1.41
 
+官网：[pik-up.site](https://pik-up.site)
 
+DMG 直链：[PikUp-macOS-v1.1.41.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.41.dmg)
+
+> 注：中国移动宽带除外。
