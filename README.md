@@ -14,7 +14,19 @@
 </p>
 
 <p align="center">
-  <img src="assets/preview.png" alt="PikUp Interface Preview" width="900" />
+  <img src="assets/poster-zh.jpg" alt="PikUp 主海报" width="720" />
+</p>
+
+<p align="center">
+  <img src="assets/player-zh.jpg" alt="PikUp AI 画质增强" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/download-zh.gif" alt="PikUp AI 引擎下载提速 45 MB/s" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/preview.png" alt="PikUp 界面预览" width="900" />
 </p>
 
 ---

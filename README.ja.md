@@ -14,7 +14,19 @@
 </p>
 
 <p align="center">
-  <img src="assets/preview.png" alt="PikUp Interface Preview" width="900" />
+  <img src="assets/poster-ja.jpg" alt="PikUp メインポスター" width="720" />
+</p>
+
+<p align="center">
+  <img src="assets/player-ja.jpg" alt="PikUp AI 画質強化" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/download-ja.gif" alt="PikUp AIエンジン ダウンロード 45 MB/s" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/preview.png" alt="PikUp インターフェース" width="900" />
 </p>
 
 ---

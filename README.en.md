@@ -14,6 +14,18 @@
 </p>
 
 <p align="center">
+  <img src="assets/poster-en.jpg" alt="PikUp Poster" width="720" />
+</p>
+
+<p align="center">
+  <img src="assets/player-en.jpg" alt="PikUp AI Picture Enhancement" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/download-en.gif" alt="PikUp AI Engine Download 45 MB/s" width="900" />
+</p>
+
+<p align="center">
   <img src="assets/preview.png" alt="PikUp Interface Preview" width="900" />
 </p>
 

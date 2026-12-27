@@ -14,7 +14,19 @@
 </p>
 
 <p align="center">
-  <img src="assets/preview.png" alt="PikUp Interface Preview" width="900" />
+  <img src="assets/poster-ko.jpg" alt="PikUp 메인 포스터" width="720" />
+</p>
+
+<p align="center">
+  <img src="assets/player-ko.jpg" alt="PikUp AI 화질 강화" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/download-ko.gif" alt="PikUp AI 엔진 다운로드 45 MB/s" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/preview.png" alt="PikUp 인터페이스 미리보기" width="900" />
 </p>
 
 ---
