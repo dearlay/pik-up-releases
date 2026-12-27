@@ -1,0 +1,39 @@
+<p align="center">
+  <img src="assets/logo.png" alt="PikUp Logo" width="96" height="96" />
+</p>
+
+<h1 align="center">PikUp</h1>
+
+<p align="center"><strong>最高のPikPakサードパーティクライアント</strong><br /><em>開いてすぐ使える · インデックス待ちゼロ · ログイン簡単 · AIスマートエンジン高速化 · プロ仕様の画質強化 · 無料</em></p>
+
+<p align="center">[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md)</p>
+
+<p align="center">
+  <a href="https://pik-up.site">公式サイト (pik-up.site)</a> ·
+  <a href="https://t.me/pikup_users">Telegram</a>
+</p>
+
+<p align="center">
+  <img src="assets/preview.png" alt="PikUp Interface Preview" width="900" />
+</p>
+
+---
+
+## 主な機能
+
+- **開いてすぐ使える**：全ライブラリのインデックス待ちなしで、フォルダをすぐ開けます。
+- **ログイン簡単**：公式ページで安全に認証し、パスワードを見たり保存したりせず、アップグレードしてもログインが維持されます。
+- **AIスマートエンジン高速化**：賢いダウンロードスケジューリング、画質を選んでダウンロード、マグネットのオフライン保存、レジューム、節約モード。
+- **プロ仕様の画質強化**：リアルタイムAI画質強化、再生画質の切り替え、外部字幕、幅広いフォーマット対応。
+- **5言語内蔵**：简体中文、繁體中文、English、한국어、日本語 — 既定はシステム言語に追従。
+- **macOS & Windowsで無料**：macOS 13.0+（Apple Silicon + Intelユニバーサル）とWindows 10 / 11。
+
+### ダウンロード v1.1.45
+
+- 公式サイト: [https://pik-up.site](https://pik-up.site)
+- macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
+- Windows x64: [PikUp-Windows-v1.1.42.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.42.exe)
+
+---
+
+> PikUpはPikPak公式とは関係のない独立したサードパーティクライアントです。無料で使えます。Museが設計に参加しました。
