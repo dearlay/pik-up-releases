@@ -44,8 +44,10 @@
 
 - 공식 사이트: [https://pik-up.site](https://pik-up.site)
 - macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64: [PikUp-Windows-v1.1.42.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.42.exe)
+- Windows x64: [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
 
 ---
 
 > PikUp은 PikPak과 무관한 독립 서드파티 클라이언트입니다. 무료로 사용하세요. Muse가 설계에 참여했습니다.
+
+PikPak 무료 공간이 작아서 부계정 여러 개로 나눠 저장 중이신가요? **비회원·부계정도 버퍼링·다운로드 속도를 확 끌어올리고** AI 화질 강화로 훨씬 선명하게.
