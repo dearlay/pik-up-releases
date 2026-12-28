@@ -40,11 +40,18 @@
 - **五语原生界面**：简体中文、繁體中文、English、한국어、日本語，默认跟随系统。
 - **双平台免费使用**：macOS 13.0+（Apple Silicon + Intel 通用包）与 Windows 10 / 11。
 
-### 下载 v1.1.45
+### 下载
 
 - 官网: [https://pik-up.site](https://pik-up.site)
 - macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64: [PikUp-Windows-v1.1.42.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.42.exe)
+- Windows x64 (v1.1.46): [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
+
+免费号与多小号存片，也能秒播不卡。
+
+#### SHA-256 校验
+
+- `PikUp-Windows-v1.1.46.exe`: `8e5827a5105c19ee3d2795b393b083572ca8f6d522fb5f2a9acdd51adb2e040d`
+- `PikUp-macOS-v1.1.45.dmg`: `ea6413d03b7e907ce605d3aac32f110c9a2adc53e496e2f97e0b6db88ccc20d2`
 
 ---
 
