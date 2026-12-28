@@ -44,8 +44,10 @@
 
 - Website: [https://pik-up.site](https://pik-up.site)
 - macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64: [PikUp-Windows-v1.1.42.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.42.exe)
+- Windows x64: [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
 
 ---
 
 > PikUp is an independent third-party client, not affiliated with PikPak. Free to use. Designed with Muse.
+
+PikPak free space too small, juggling alt accounts? **Speeds up buffering and downloads even on free/alt accounts**, plus AI quality enhancement.
