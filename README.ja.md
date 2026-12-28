@@ -44,8 +44,10 @@
 
 - 公式サイト: [https://pik-up.site](https://pik-up.site)
 - macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64: [PikUp-Windows-v1.1.42.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.42.exe)
+- Windows x64: [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
 
 ---
 
 > PikUpはPikPak公式とは関係のない独立したサードパーティクライアントです。無料で使えます。Museが設計に参加しました。
+
+PikPak無料枠が小さくてサブアカウントを量産して保存してませんか？**無料会員・サブ垢でもバッファリングとダウンロードを高速化**、AI画質強化でくっきり鮮明に。
