@@ -51,3 +51,23 @@
 > PikUp is an independent third-party client, not affiliated with PikPak. Free to use. Designed with Muse.
 
 PikPak free space too small, juggling alt accounts? **Speeds up buffering and downloads even on free/alt accounts**, plus AI quality enhancement.
+
+---
+
+## About PikUp
+
+PikUp (Pik-Up) is a free third-party PikPak desktop client and player for Mac and Windows: save shared links to your own drive, then download or play with clarity switching, AI picture-quality enhancement (up to 5x clearer) and an AI speed engine. Five-language interface.
+
+- Website: https://pik-up.site/en
+- PikPak player: https://pik-up.site/en/pikpak-player
+- PikPak download slow: https://pik-up.site/en/pikpak-download
+- AI quality enhancement: https://pik-up.site/en/pikpak-quality
+- PikUp vs Piko: https://pik-up.site/en/vs-piko
+- Telegram user group: search pikup_users
+
+## Contributors
+
+- Muse
+- Antigravity
+
+© 2026 Pik-Up. All rights reserved. Copying, imitation and unauthorized redistribution are prohibited. This repository contains release packages and documentation only, no source code.
