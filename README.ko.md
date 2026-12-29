@@ -51,3 +51,23 @@
 > PikUp은 PikPak과 무관한 독립 서드파티 클라이언트입니다. 무료로 사용하세요. Muse가 설계에 참여했습니다.
 
 PikPak 무료 공간이 작아서 부계정 여러 개로 나눠 저장 중이신가요? **비회원·부계정도 버퍼링·다운로드 속도를 확 끌어올리고** AI 화질 강화로 훨씬 선명하게.
+
+---
+
+## PikUp 소개
+
+PikUp(Pik-Up)은 Mac과 Windows용 무료 PikPak 서드파티 데스크톱 클라이언트이자 플레이어입니다. 공유 링크를 내 드라이브에 저장한 뒤 다운로드하거나 재생하고, 화질 전환, AI 화질 보정(최대 5배 선명), AI 속도 엔진을 제공합니다. 한국어 포함 5개 언어 UI.
+
+- 공식 사이트: https://pik-up.site/ko
+- PikPak 플레이어: https://pik-up.site/ko/pikpak-player
+- PikPak 다운로드 느림: https://pik-up.site/ko/pikpak-download
+- AI 화질 보정: https://pik-up.site/ko/pikpak-quality
+- PikUp vs Piko: https://pik-up.site/ko/vs-piko
+- Telegram 사용자 그룹: pikup_users 검색
+
+## Contributors
+
+- Muse
+- Antigravity
+
+© 2026 Pik-Up. 모든 권리 보유. 복제, 모방, 무단 재배포를 금지합니다. 이 저장소에는 릴리스 패키지와 문서만 있으며 소스 코드는 없습니다.
