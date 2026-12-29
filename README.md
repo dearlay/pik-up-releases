@@ -56,3 +56,23 @@
 ---
 
 > PikUp 是独立第三方客户端，与 PikPak 官方无关。免费使用。由 Muse 参与设计。
+
+---
+
+## 关于 PikUp
+
+PikUp（Pik-Up）是 Mac 与 Windows 的 PikPak 第三方桌面客户端与播放器：分享链接转存后下载或播放，清晰度可切换，AI 画质增强提升 5 倍清晰度，AI 智能引擎提速，五语界面，免费使用。
+
+- 官网：https://pik-up.site/
+- PikPak 播放器：https://pik-up.site/pikpak-player
+- PikPak 下载：https://pik-up.site/pikpak-download
+- AI 画质增强：https://pik-up.site/pikpak-quality
+- PikUp vs Piko：https://pik-up.site/vs-piko
+- Telegram 用户群：TG 搜索 pikup_users
+
+## Contributors
+
+- Muse
+- Antigravity
+
+© 2026 Pik-Up. 保留所有权利，禁止抄袭、仿冒与未经授权的再分发。本仓库仅提供发布包与说明，不含源码。
