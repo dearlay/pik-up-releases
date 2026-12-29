@@ -51,3 +51,23 @@
 > PikUpはPikPak公式とは関係のない独立したサードパーティクライアントです。無料で使えます。Museが設計に参加しました。
 
 PikPak無料枠が小さくてサブアカウントを量産して保存してませんか？**無料会員・サブ垢でもバッファリングとダウンロードを高速化**、AI画質強化でくっきり鮮明に。
+
+---
+
+## PikUp について
+
+PikUp（Pik-Up）はMacとWindows向けの無料PikPakサードパーティ製デスクトップクライアント＆動画プレーヤーです。共有リンクを自分のドライブに保存してからダウンロード・再生、画質切替、AI画質補正（最大5倍鮮明）、AI高速エンジン搭載。日本語を含む5言語UI。
+
+- 公式サイト: https://pik-up.site/ja
+- PikPak 動画プレーヤー: https://pik-up.site/ja/pikpak-player
+- PikPak ダウンロードが遅い: https://pik-up.site/ja/pikpak-download
+- AI画質補正: https://pik-up.site/ja/pikpak-quality
+- PikUp vs Piko: https://pik-up.site/ja/vs-piko
+- Telegramユーザーグループ: pikup_users で検索
+
+## Contributors
+
+- Muse
+- Antigravity
+
+© 2026 Pik-Up. 無断複製・模倣・再配布を禁止します。本リポジトリにはリリースパッケージとドキュメントのみで、ソースコードは含まれません。
