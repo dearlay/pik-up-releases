@@ -13,6 +13,10 @@
   <a href="https://t.me/pikup_users">Telegram</a>
 </p>
 
+## AI画質強化の比較
+
+https://github.com/user-attachments/assets/3dbb197c-3e25-461b-9c55-c3c8fbba9f7d
+
 <p align="center">
   <img src="assets/poster-ja.jpg" alt="PikUp メインポスター" width="720" />
 </p>
@@ -38,13 +42,15 @@
 - **AIスマートエンジン高速化**：賢いダウンロードスケジューリング、画質を選んでダウンロード、マグネットのオフライン保存、レジューム、節約モード。
 - **プロ仕様の画質強化**：リアルタイムAI画質強化、再生画質の切り替え、外部字幕、幅広いフォーマット対応。
 - **5言語内蔵**：简体中文、繁體中文、English、한국어、日本語 — 既定はシステム言語に追従。
-- **macOS & Windowsで無料**：macOS 13.0+（Apple Silicon + Intelユニバーサル）とWindows 10 / 11。
+- **4プラットフォームで無料**：macOS、Windows、iOS / iPad、Android — macOS 13.0+（Apple Silicon + Intelユニバーサル）とWindows 10 / 11。
 
-### ダウンロード v1.1.45
+### ダウンロード
 
 - 公式サイト: [https://pik-up.site](https://pik-up.site)
-- macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64: [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
+- macOS v1.1.51: [PikUp-macOS-v1.1.51.dmg](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.51/PikUp-macOS-v1.1.51.dmg)
+- Windows x64 v1.1.51: [PikUp_1.1.51_x64-setup.exe](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.51/PikUp_1.1.51_x64-setup.exe)
+- iOS / iPad v1.1.50 (IPA): [PikUp-iOS-v1.1.50.ipa](https://github.com/dearlay/pik-up-releases/releases/download/ios-v1.1.50/PikUp-iOS-v1.1.50.ipa)
+- Android v1.1.50: [PikUp-Android-v0.1.9.apk](https://github.com/dearlay/pik-up-releases/releases/download/android-v0.1.9/PikUp-Android-v0.1.9.apk)
 
 ---
 
