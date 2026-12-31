@@ -13,6 +13,10 @@
   <a href="https://t.me/pikup_users">Telegram</a>
 </p>
 
+## AI 画质增强对比
+
+https://github.com/user-attachments/assets/05599cac-a3c4-4fa2-98e5-855006477f5d
+
 <p align="center">
   <img src="assets/poster-zh.jpg" alt="PikUp 主海报" width="720" />
 </p>
@@ -38,20 +42,17 @@
 - **AI 智能引擎提速**：智能调度下载，支持清晰度下载、磁力离线入库、断点续传与节省流量模式。
 - **专业画质增强**：实时 AI 画质增强，播放清晰度可切换，外挂字幕与全格式播放。
 - **五语原生界面**：简体中文、繁體中文、English、한국어、日本語，默认跟随系统。
-- **双平台免费使用**：macOS 13.0+（Apple Silicon + Intel 通用包）与 Windows 10 / 11。
+- **四平台免费使用**：macOS、Windows、iOS / iPad 与 Android。
 
 ### 下载
 
 - 官网: [https://pik-up.site](https://pik-up.site)
-- macOS (Apple Silicon + Intel, v1.1.45): [PikUp-macOS-v1.1.45.dmg](https://dl.pik-up.site/PikUp-macOS-v1.1.45.dmg)
-- Windows x64 (v1.1.46): [PikUp-Windows-v1.1.46.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.46.exe)
+- macOS (Apple Silicon + Intel, v1.1.50): [PikUp-macOS-v1.1.50.dmg](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.50/PikUp-macOS-v1.1.50.dmg)
+- Windows x64 (v1.1.48): [PikUp-Windows-v1.1.48.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.48.exe)
+- iOS / iPad (v1.1.50, IPA 自签安装): [PikUp-iOS-v1.1.50.ipa](https://github.com/dearlay/pik-up-releases/releases/download/ios-v1.1.50/PikUp-iOS-v1.1.50.ipa)
+- Android (v0.1.9): [PikUp-Android-v0.1.9.apk](https://github.com/dearlay/pik-up-releases/releases/download/android-v0.1.9/PikUp-Android-v0.1.9.apk)
 
 免费号与多小号存片，也能秒播不卡。
-
-#### SHA-256 校验
-
-- `PikUp-Windows-v1.1.46.exe`: `8e5827a5105c19ee3d2795b393b083572ca8f6d522fb5f2a9acdd51adb2e040d`
-- `PikUp-macOS-v1.1.45.dmg`: `ea6413d03b7e907ce605d3aac32f110c9a2adc53e496e2f97e0b6db88ccc20d2`
 
 ---
 
@@ -61,18 +62,18 @@
 
 ## 关于 PikUp
 
-PikUp（Pik-Up）是 Mac 与 Windows 的 PikPak 第三方桌面客户端与播放器：分享链接转存后下载或播放，清晰度可切换，AI 画质增强提升 5 倍清晰度，AI 智能引擎提速，五语界面，免费使用。
+PikUp 是 PikPak 的第三方客户端，为 PikPak 用户提供更流畅、更专注的媒体体验：浏览与搜索全库、即时播放、下载、AI 画质增强等。所有登录均通过 PikPak 官方页面完成，PikUp 不接触、不保存你的账号密码。
 
-- 官网：https://pik-up.site/
-- PikPak 播放器：https://pik-up.site/pikpak-player
-- PikPak 下载：https://pik-up.site/pikpak-download
-- AI 画质增强：https://pik-up.site/pikpak-quality
-- PikUp vs Piko：https://pik-up.site/vs-piko
-- Telegram 用户群：TG 搜索 pikup_users
+- 官网: https://pik-up.site
+- Telegram 用户群: https://t.me/pikup_users
+- GitHub Releases: https://github.com/dearlay/pik-up-releases/releases
+- 隐私说明: https://pik-up.site/privacy.html
+- 联系方式: https://t.me/pikup_users
+- 仓库主页: https://github.com/dearlay/pik-up-releases
 
 ## Contributors
 
-- Muse
-- Antigravity
+- Muse (Anthropic)
+- Antigravity (Google)
 
-© 2026 Pik-Up. 保留所有权利，禁止抄袭、仿冒与未经授权的再分发。本仓库仅提供发布包与说明，不含源码。
+© 2026 PikUp. All rights reserved.
