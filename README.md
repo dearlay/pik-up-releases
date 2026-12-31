@@ -47,8 +47,8 @@ https://github.com/user-attachments/assets/05599cac-a3c4-4fa2-98e5-855006477f5d
 ### 下载
 
 - 官网: [https://pik-up.site](https://pik-up.site)
-- macOS (Apple Silicon + Intel, v1.1.50): [PikUp-macOS-v1.1.50.dmg](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.50/PikUp-macOS-v1.1.50.dmg)
-- Windows x64 (v1.1.48): [PikUp-Windows-v1.1.48.exe](https://dl.pik-up.site/PikUp-Windows-v1.1.48.exe)
+- macOS (Apple Silicon + Intel, v1.1.51): [PikUp-macOS-v1.1.51.dmg](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.51/PikUp-macOS-v1.1.51.dmg)
+- Windows x64 (v1.1.51): [PikUp_1.1.51_x64-setup.exe](https://github.com/dearlay/pik-up-releases/releases/download/v1.1.51/PikUp_1.1.51_x64-setup.exe)
 - iOS / iPad (v1.1.50, IPA 自签安装): [PikUp-iOS-v1.1.50.ipa](https://github.com/dearlay/pik-up-releases/releases/download/ios-v1.1.50/PikUp-iOS-v1.1.50.ipa)
 - Android (v0.1.9): [PikUp-Android-v0.1.9.apk](https://github.com/dearlay/pik-up-releases/releases/download/android-v0.1.9/PikUp-Android-v0.1.9.apk)
 
